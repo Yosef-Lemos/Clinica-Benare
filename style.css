@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    padding: 2% 0% 0% 15%;
+}
+
+.cabecalho__menu__links {
+    font-family: 'montserrat', sans-serif;
+    font-size: 2.25rem;
+    color: #22D4FD;
+    padding: 2% 0% 0% 15%;
+    display: flex;
+    gap: 80px;
+   }
+
+.cabecalho__links__botoes {
+    display: flex;
+    gap: 80px;
+    font-family: 'montserrat' , sans-serif;
+    font-size: 1.5rem;
+    color: #22D4FD;
+}
+
+body {
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: #1B3C50;
+    color: white;
+}
+.DestaqueTitulo {
+    color: #22D4FD;
+}
+
+.apresentacao {
+    padding: 5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.apresentacao__conteudo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.apresentacao__conteudo__titulo {
+    font-size: 2.25rem;
+    font-family: 'Krona One', sans-serif;
+}
+
+.apresentacao__conteudo__texto {
+    font-size: 1.5rem;
+        font-family: 'Montserrat', sans-serif;
+        display: flex;
+
+}
+
+.apresentacao__conteudo__links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.apresentacao__conteudo__links__subtitulo {
+    font-family: 'Krona One', sans-serif;
+    font-size: 1.5rem;
+}
+
+.apresentacao__botao {
+    border: 2px solid #22D4FD;
+    width: 378px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    padding: 21.5px 0;
+    text-decoration: none;
+    color: #f6f6f6;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.apresentacao__botao:hover {
+    background-color: gray;
+}
+
+.apresentacao__imagem {
+    width: 50%;
+}
+
+.rodape {
+    padding: 24px;
+    color: black;
+    background-color: #22D4FD;
+    text-align: center;
+    font-family: 'montserrat' , sans-serif;
+    font-size: 1.5rem;
+}
